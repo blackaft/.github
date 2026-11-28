@@ -5,7 +5,8 @@ Blackaft is neither an AI agency nor a consulting firm.
 We run end-to-end programme management processes complete with analysis, design, implementation, assurance, acceptance and post-release support to deliver custom tools, resources, frameworks and hands-on bootcamps for SMEs who want to implement AI on their own. We achieve that by:
 
 - Fusing different functions (software, product, marketing, storytelling, design, training and so forth).
-- Orchestrating SME teams to execute outcomes themselves, using their AI.
+- Producing AI-first artifacts (interfaces, apps, executable scripts, schemas and so forth) - for the more technical, these could be loosely described as harnesses.
+- Orchestrating SME teams to achieve outcomes themselves, using their AI.
 
 Goals we can support:
 
@@ -19,16 +20,8 @@ Goals we can support:
 ![From left to right: George Kary, Giannis Zaoudis with ProductPanda, Konstantinos Papadopoulos with Chillrep, Yannis Imelos with Linq, Thanos Doumas with Flownest, Pavlos Tsaousakis with Beegger, Martin Ullim with Zenex Innovations and Christos Mitsis with Kallos Branding](blackaft-people.png)
 ![From left to right: Linq, ProductPanda, Beegger, Chillrep, Flownest, Zenex Innovations, Kallos Branding](blackaft-logos.png)
 
-## ☕ Goodies for humans
+## ☕ Meet the partners
 
-- Creative studio with Thanos Doumas & [Flownest](https://linktr.ee/flownest_) 💻 and Christos Mitsis & [Kallos Branding](https://kallosbranding.com/) ✨.
-- Marketing, branding and positioning with Christos Mitsis & [Kallos Branding](https://kallosbranding.com/) ✨.
-- Business development and co-ventures with [Zenex Innovations](https://zenexinnovations.com/) 💻.
-- AI training and transformation with [Chillrep](https://chillrep.com/) 🤖 and [Linq](https://linq.co/en/) 💼.
-- Product management, design and engineering with [ProductPanda](https://www.productpanda.ai/) 🐼 and Pavlos Tsaousakis & [Beegger](https://www.beegger.com/) 🐝
-- Delivery management with [George Kary](https://blackaft.com/associates/george-kary/) 🫡
-
-## 🤖 Goodies for AI, you say?
-
-- Discover skills and adapters for AI agents under [blackaft/skills](https://github.com/blackaft/skills)
-- Explore public resources for AI under [blackaft/resources](https://github.com/blackaft/resources)
+- [George Kary](https://www.linkedin.com/in/georgekary/); Delivery Manager with 20+ years of cross-functional experience, 100+ public/private sector projects, 50+ enterprise-level training engagements and 2M+ in budgets handled across 10+ industries in Europe, Australia and the USA.
+- [Chris Mitsis](https://www.linkedin.com/in/christosmitsis/) helps align Blackaft's deliverables with the internal positioning and messaging of SME teams.
+- [Yannis Imelos](https://www.linkedin.com/in/yannis-imelos/) @[Linq](https://linq.co/en/?utm_source=blackaft.com&utm_medium=referral); CEO and Co-founder, connecting 4K+ companies with 200K+ candidates across the globe. Blackaft works with Linq to deliver hands-on bootcamps and HR modules for SMEs.
