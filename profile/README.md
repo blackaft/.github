@@ -8,14 +8,14 @@ We run end-to-end programme management processes complete with analysis, design,
 - Producing AI-first artifacts (interfaces, apps, executable scripts, schemas and so forth) - for the more technical, these could be loosely described as harnesses.
 - Orchestrating SME teams to achieve outcomes themselves, using their AI.
 
-Goals we can support:
+Outcomes we can support:
 
 1. Aligning SME teams on AI expectations.
 2. Onboarding teams on AI workspaces.
 3. Introducing data policies for AI.
 4. Self-implementating workflow automations with AI.
 5. Self-implementating AI autonomous processes.
-6. Building and govering your own apps with AI.
+6. Building and governing your own apps with AI.
 
 ## ☕ Meet the partners
 
