@@ -1,5 +1,8 @@
 # Well, hello there 👋
 
+Blackaft equips SMEs with tools, resources, frameworks and hands-on bootcamps to help them implement AI on their own.
+
+
 Blackaft is a professional services collective, founded by George Kary ([@geogkary](https://github.com/geogkary)) to help bring multidisciplinary delivery to solopreneurs, startups and SMEs looking to launch, pivot or adopt AI.
 
 ![From left to right: George Kary, Giannis Zaoudis with ProductPanda, Konstantinos Papadopoulos with Chillrep, Yannis Imelos with Linq, Thanos Doumas with Flownest, Pavlos Tsaousakis with Beegger, Martin Ullim with Zenex Innovations and Christos Mitsis with Kallos Branding](blackaft-people.png)
@@ -18,9 +21,3 @@ Blackaft is a professional services collective, founded by George Kary ([@geogka
 
 - Discover skills and adapters for AI agents under [blackaft/skills](https://github.com/blackaft/skills)
 - Explore public resources for AI under [blackaft/resources](https://github.com/blackaft/resources)
-
-## 🤝 Let's connect
-
-- Join the network on [LinkedIn](https://www.linkedin.com/company/blackaft/about/)
-- Catch the latest in multidisciplinary cases on [Substack](https://blackaft.substack.com/about) (via email)
-- Follow the (only important) nuggets on [X](https://x.com/blackaftx)
