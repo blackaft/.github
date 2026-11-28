@@ -13,8 +13,8 @@ Outcomes we can support:
 1. Aligning SME teams on AI expectations.
 2. Onboarding teams on AI workspaces.
 3. Introducing data policies for AI.
-4. Self-implementating workflow automations with AI.
-5. Self-implementating AI autonomous processes.
+4. Self-implementing workflow automations with AI.
+5. Self-implementing AI autonomous processes.
 6. Building and governing your own apps with AI.
 
 ## ☕ Meet the partners
