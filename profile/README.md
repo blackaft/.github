@@ -17,10 +17,9 @@ Goals we can support:
 5. Self-implementating AI autonomous processes.
 6. Building and govering your own apps with AI.
 
-![From left to right: George Kary, Giannis Zaoudis with ProductPanda, Konstantinos Papadopoulos with Chillrep, Yannis Imelos with Linq, Thanos Doumas with Flownest, Pavlos Tsaousakis with Beegger, Martin Ullim with Zenex Innovations and Christos Mitsis with Kallos Branding](blackaft-people.png)
-![From left to right: Linq, ProductPanda, Beegger, Chillrep, Flownest, Zenex Innovations, Kallos Branding](blackaft-logos.png)
-
 ## ☕ Meet the partners
+
+![From left to right: George Kary, Giannis Zaoudis with ProductPanda, Yannis Imelos with Linq, Pavlos Tsaousakis with Beegger, Martin Ullim with Zenex Innovations and Christos Mitsis](blackaft-people.png)
 
 - [George Kary](https://www.linkedin.com/in/georgekary/); Delivery Manager with 20+ years of cross-functional experience, 100+ public/private sector projects, 50+ enterprise-level training engagements and 2M+ in budgets handled across 10+ industries in Europe, Australia and the USA.
 - [Chris Mitsis](https://www.linkedin.com/in/christosmitsis/) helps align Blackaft's deliverables with the internal positioning and messaging of SME teams.
