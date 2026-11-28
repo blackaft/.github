@@ -1,9 +1,20 @@
 # Well, hello there 👋
 
-Blackaft equips SMEs with tools, resources, frameworks and hands-on bootcamps to help them implement AI on their own.
+Blackaft is neither an AI agency nor a consulting firm.
 
+We run end-to-end programme management processes complete with analysis, design, implementation, assurance, acceptance and post-release support to deliver custom tools, resources, frameworks and hands-on bootcamps for SMEs who want to implement AI on their own. We achieve that by:
 
-Blackaft is a professional services collective, founded by George Kary ([@geogkary](https://github.com/geogkary)) to help bring multidisciplinary delivery to solopreneurs, startups and SMEs looking to launch, pivot or adopt AI.
+- Fusing different functions (software, product, marketing, storytelling, design, training and so forth).
+- Orchestrating SME teams to execute outcomes themselves, using their AI.
+
+Goals we can support:
+
+1. Aligning SME teams on AI expectations.
+2. Onboarding teams on AI workspaces.
+3. Introducing data policies for AI.
+4. Self-implementating workflow automations with AI.
+5. Self-implementating AI autonomous processes.
+6. Building and govering your own apps with AI.
 
 ![From left to right: George Kary, Giannis Zaoudis with ProductPanda, Konstantinos Papadopoulos with Chillrep, Yannis Imelos with Linq, Thanos Doumas with Flownest, Pavlos Tsaousakis with Beegger, Martin Ullim with Zenex Innovations and Christos Mitsis with Kallos Branding](blackaft-people.png)
 ![From left to right: Linq, ProductPanda, Beegger, Chillrep, Flownest, Zenex Innovations, Kallos Branding](blackaft-logos.png)
